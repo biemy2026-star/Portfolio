@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Work — DevOps Volunteer Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav>
+      <a href="index.html" class="logo">DevOps Volunteer</a>
+      <ul class="nav">
+        <li><a href="work.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Get in Touch</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Work & Labs</h1>
+    <p>Below are highlights of roles and technical labs completed during the first year of my DevOps journey.</p>
+
+    <section class="card-list">
+      <article class="card">
+        <h2>Junior DevOps Engineer — Example Company</h2>
+        <p>Automated CI pipelines, containerized microservices, and improved monitoring dashboards. Key tools: Docker, GitHub Actions, Prometheus.</p>
+      </article>
+
+      <article class="card">
+        <h2>Technical Lab — Infrastructure as Code</h2>
+        <p>Built reproducible environments using Terraform and automated deployments for a sample service to validate recoverability and cost controls.</p>
+      </article>
+
+      <article class="card">
+        <h2>Open Lab — Monitoring & Alerting</h2>
+        <p>Configured Prometheus + Grafana and created alerting rules to reduce incident MTTR during simulated outages.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">© <span id="year"></span> DevOps Volunteer</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
